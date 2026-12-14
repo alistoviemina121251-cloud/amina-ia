@@ -1,0 +1,3 @@
+:HL["/amina-ia/_next/static/chunks/3ylwl2tj16kn9.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"J5ZlgqvQwmYdjLExhIMgJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
