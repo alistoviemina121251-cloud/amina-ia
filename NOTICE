@@ -1,0 +1,19 @@
+AMINA IA
+Copyright 2026 AMINA IA
+
+The AMINA IA source code is licensed under the Apache License, Version 2.0 (see LICENSE), except:
+
+- engine/three_d/ : scripts executed inside Blender, licensed under the GNU General Public License,
+  version 3 or later (see licenses/GPL-3.0.txt).
+
+The Windows installer also contains third-party software (Python, Python packages, Rust crates, JavaScript
+libraries and fonts). Each keeps its own license: see THIRD-PARTY-LICENSES.txt in the "licenses" folder of the
+installed application.
+
+AMINA IA does not redistribute the programs and models that users install from inside the application. They are
+downloaded from their official sites, at the user's request, under their own licenses: Blender (GPL-3.0),
+ComfyUI (GPL-3.0), PyTorch (BSD-3-Clause) with NVIDIA CUDA libraries (NVIDIA CUDA EULA), PyAV (BSD-3-Clause) with
+FFmpeg (GPL-3.0), Pocket TTS (MIT), Wan 2.1 (Apache-2.0) and Stable Audio 3 (Stability AI Community License).
+
+Blender, ComfyUI, PyTorch, NVIDIA, CUDA, FFmpeg and Windows are trademarks or names of their respective owners.
+AMINA IA is not affiliated with or endorsed by them.

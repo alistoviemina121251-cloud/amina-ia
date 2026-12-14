@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Node / Next.js (frontend/.gitignore complète)
+node_modules/
+.next/
+out/
+
+# Programmes installés depuis AMINA (backend/app/components)
+/engine/.downloads/
+/engine/.tmp/
+/engine/.venv/
+/engine/python/
+/engine/comfyui/
+/engine/media/
+/engine/blender/
+/engine/voice/
+
+# Modèles IA, sorties et données locales (base des projets) : jamais versionnés
+/data/
+/models/
+/outputs/
+*.safetensors
+*.gguf
+*.ckpt
+*.pt
+*.pth
+
+# Environnement
+.env
+.env.*
+!.env.example
+
+# Système
+Thumbs.db
+.DS_Store
+
+# Application installable : moteur embarqué (scripts/build-runtime.py) et fichiers à publier
+/desktop/.cache/
+/desktop/src-tauri/amina-runtime/
+/release/

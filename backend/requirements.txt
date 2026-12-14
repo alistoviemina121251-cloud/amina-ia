@@ -1,0 +1,7 @@
+# AMINA IA — dépendances d'exécution du backend local.
+# PyTorch et ComfyUI n'y sont PAS : ils ont leur propre environnement (engine/.venv, scripts/setup-engine.ps1).
+fastapi>=0.115,<1
+uvicorn>=0.32,<1
+pydantic>=2.9,<3
+psutil>=6.0,<8
+websockets>=14,<18

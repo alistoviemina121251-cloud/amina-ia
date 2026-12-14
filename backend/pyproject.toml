@@ -1,0 +1,10 @@
+[project]
+name = "amina-backend"
+version = "0.1.0"
+description = "AMINA IA — API locale (détection matériel, catalogue de modèles, orchestration)"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

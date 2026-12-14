@@ -1,0 +1,16 @@
+{
+  "name": "amina-ia-desktop",
+  "version": "0.8.0",
+  "private": true,
+  "description": "Application de bureau AMINA IA (Tauri 2) : fenêtre native, lancement du moteur local.",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "node scripts/build.mjs",
+    "icons": "tauri icon app-icon.svg",
+    "info": "tauri info"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0"
+  }
+}

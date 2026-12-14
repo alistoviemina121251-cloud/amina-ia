@@ -1,0 +1,46 @@
+name: Essai ou problème · Test report or problem
+description: Dites comment AMINA IA fonctionne chez vous · Tell us how AMINA IA works for you
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cette page est **publique** : n'indiquez aucune information personnelle.
+        This page is **public**: do not include any personal information.
+  - type: input
+    id: version
+    attributes:
+      label: Version d'AMINA IA · AMINA IA version
+      placeholder: 0.8.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows
+      placeholder: Windows 10, Windows 11
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Carte graphique et mémoire vive · Graphics card and memory
+      placeholder: RTX 3060 12 Go, 16 Go de RAM
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Ce qui s'est passé · What happened
+      description: |
+        Essai réussi, ou étape et message exact du problème. La liste des étapes est dans docs/fiche-essai.md.
+        Successful test, or the step and exact message of the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Journal (facultatif) · Log (optional)
+      description: |
+        Fichier %LOCALAPPDATA%\com.aminaia.studio\logs\moteur.log. Il peut contenir votre nom d'utilisateur Windows : effacez-le avant.
+        It may contain your Windows user name: remove it first.
+      render: text

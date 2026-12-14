@@ -1,0 +1,23 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "bundle": {
+    "publisher": "AMINA IA",
+    "copyright": "Copyright 2026 AMINA IA. Apache-2.0.",
+    "license": "Apache-2.0",
+    "resources": {
+      "amina-runtime": "amina-runtime"
+    },
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["English", "French"],
+        "customLanguageFiles": {
+          "English": "installer/English.nsh",
+          "French": "installer/French.nsh"
+        },
+        "installerIcon": "icons/icon.ico",
+        "installerHooks": "installer/hooks.nsh"
+      }
+    }
+  }
+}
